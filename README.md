@@ -129,8 +129,10 @@ I’m open to conversations about Python, Telegram bots, backend development, au
 [![Telegram](https://img.shields.io/badge/Telegram-faridahmad2003-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/faridahmad2003)
 [![Facebook](https://img.shields.io/badge/Facebook-farid.dev-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/farid.dev)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-526777?style=flat-square&logo=gmail&logoColor=white)](mailto:faridahmadkhanofficial@gmail.com)
-.[![Website].
-.(https://faridahmad.com)].
+
+
+[![Website](https://img.shields.io/badge/Website-faridahmad.com-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://faridahmad.com)
+
 
 <br />
 
