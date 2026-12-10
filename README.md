@@ -10,6 +10,10 @@
 [![Website](https://img.shields.io/badge/Website-Khan%20Software-168B78?style=for-the-badge&logo=google-chrome&logoColor=white)](https://khansoftware.cc.cd)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-526777?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faridahmadkhanofficial@gmail.com)
 
+
+[![Website](https://img.shields.io/badge/Website-faridahmad.com-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://faridahmad.com)
+
+
 ![Followers](https://img.shields.io/github/followers/faridahmadkan?label=Followers&style=flat-square&color=168B78)
 ![Profile views](https://komarev.com/ghpvc/?username=faridahmadkan&label=Profile%20views&color=526777&style=flat-square)
 
