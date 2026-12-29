@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280" role="img" aria-labelledby="title">
+<title id="title">Farid Ahmad Khan · Web and Python Developer · Kabul, Afghanistan</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".28"><stop stop-color="#09192f"/><stop offset=".62" stop-color="#102c45"/><stop offset="1" stop-color="#106466"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle r="1" cx="3" cy="3" fill="#96ffdf" opacity=".19"/></pattern>
+<clipPath id="frame"><rect width="1100" height="280" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1100" height="280" fill="url(#sky)"/>
+<rect x="535" width="565" height="280" fill="url(#dots)"/>
+<circle cx="878" cy="132" r="86" fill="#ffcb88"/>
+<g fill="none" stroke="#ffe5bb" opacity=".38"><circle cx="878" cy="132" r="97"/><circle cx="878" cy="132" r="113"/></g>
+<path fill="#407b88" d="M500 280L723 99 752 122 786 91 899 179 991 81 1056 135 1100 96V280Z"/>
+<path fill="#204d65" d="M480 280L670 181 700 190 824 78 915 165 966 122 1100 218V280Z"/>
+<path fill="#b6e4df" d="M747 148L824 78 890 141 841 112 846 126 816 103 792 132 796 118Z"/>
+<path fill="#11384e" d="M494 280L701 163 811 223 1017 109 1100 162V280Z"/>
+<path fill="#0b2037" d="M392 280L685 211 777 239 895 182 952 202 1100 135V280Z"/>
+<path d="M405 288 Q620 220 747 252 T1100 160" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 295 Q620 227 747 258 T1100 171" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 302 Q620 234 747 264 T1100 182" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 309 Q620 241 747 270 T1100 193" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 316 Q620 248 747 276 T1100 204" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 323 Q620 255 747 282 T1100 215" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 330 Q620 262 747 288 T1100 226" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 337 Q620 269 747 294 T1100 237" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 344 Q620 276 747 300 T1100 248" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<path d="M405 351 Q620 283 747 306 T1100 259" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<g font-family="Verdana,DejaVu Sans,sans-serif">
+<path stroke="#63ead1" stroke-width="4" d="M50 53h44"/>
+<text x="109" y="59" font-size="17" letter-spacing="3" fill="#82f5dc">KABUL, AFGHANISTAN</text>
+<text x="46" y="134" font-size="55" font-weight="700" letter-spacing="-2" fill="#f8fafc">Farid Ahmad Khan</text>
+<text x="49" y="182" font-size="29" fill="#d6e8f5">Web &amp; Python Developer</text>
+<text x="50" y="239" font-family="monospace" font-size="19" fill="#82f5dc">faridahmad.com</text>
+</g></g></svg>
