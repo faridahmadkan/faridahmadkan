@@ -12,7 +12,7 @@
 
 I'm **Farid Ahmad Khan**, a web and Python developer based in **Kabul, Afghanistan**. I build multilingual websites, business applications, and automation tools. I also publish projects under **Khan Software**.
 
-I work directly with clients from the first sketch through deployment. I build tools for everyday tasks, whether that's preparing invoices, reviewing meter readings, or routing a service request.
+I work directly with clients from the first sketch through deployment. My projects help people prepare invoices, review meter readings, and route service requests.
 
 > **English · دری · پښتو**  
 > I design for both reading directions. I check the details that are easy to miss, like a phone number inside a Dari paragraph or an English email address in a Pashto form.
@@ -117,14 +117,14 @@ A Windows application for retailers and wholesalers to manage customers, stock, 
   <a href="https://github.com/faridahmadkan?tab=overview"><img width="78%" src="https://streak-stats.demolab.com/?user=faridahmadkan&amp;theme=github-dark-blue&amp;hide_border=true&amp;ring=56DCC5&amp;fire=FFBE75&amp;currStreakLabel=56DCC5" alt="Current and longest GitHub contribution streaks" /></a>
 </p>
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=faridahmadkan&amp;theme=github_dark" alt="GitHub statistics" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=faridahmadkan&amp;theme=github_dark" alt="Public repositories by primary language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=faridahmadkan&amp;theme=dracula" alt="GitHub statistics" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=faridahmadkan&amp;theme=dracula" alt="Public repositories by primary language" />
 </p>
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=faridahmadkan&amp;bg_color=0d1117&amp;color=93c5df&amp;line=56dcc5&amp;point=ffbe75&amp;area=true&amp;hide_border=true&amp;custom_title=Recent%20contributions" alt="Recent GitHub contributions by day" />
 </p>
 
-<sub>These third-party charts can lag behind GitHub. Language counts reflect the main language of each repository. [View activity on GitHub](https://github.com/faridahmadkan#year-list-container) · [Browse repositories](https://github.com/faridahmadkan?tab=repositories)</sub>
+<sub>Third-party cards use public data and may lag behind GitHub. Private work can be missing from commit, issue, and pull request totals. [View activity on GitHub](https://github.com/faridahmadkan#year-list-container) · [Browse repositories](https://github.com/faridahmadkan?tab=repositories)</sub>
 
 ## What I'm learning
 
