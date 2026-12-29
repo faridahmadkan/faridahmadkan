@@ -4,7 +4,7 @@
 
 [**Portfolio**](https://faridahmad.com/)　·　[**Email**](mailto:faridahmadkhanofficial@gmail.com)　·　[**Telegram**](https://t.me/faridahmad2003)　·　[**ORCID**](https://orcid.org/0009-0006-0506-3977)
 
-[Projects](#selected-projects)　 /　 [Technologies](#technologies)　 /　 [GitHub activity](#github-activity)　 /　 [Learning](#what-im-learning)
+[Technologies](#technologies)　 /　 [GitHub activity](#github-activity)　 /　 [Projects](#selected-projects)　 /　 [Learning](#what-im-learning)
 
 </div>
 
@@ -16,44 +16,6 @@ I work directly with clients from the first sketch through deployment. My projec
 
 > **English · دری · پښتو**  
 > I design for both reading directions. I check the details that are easy to miss, like a phone number inside a Dari paragraph or an English email address in a Pashto form.
-
-## Selected projects
-
-### [Dr. Ihsanullah Salarzai](https://drsalarzai.com/)　·　Multilingual healthcare website
-
-Patients can browse **100 procedure guides**, compare options, and request a consultation in English, Dari, or Pashto. I used a shared content model to keep the language versions aligned and handled the site from design through hosting and HTTPS setup.
-
-`JavaScript` `RTL layouts` `Vazirmatn` `Render` `Cloudflare`
-
-### [CivicTrack](https://github.com/faridahmadkan/CivicTrack)　·　Municipal services
-
-Residents report problems such as a leaking pipe or broken streetlight with a location and photo. Administrators assign the work, field staff document repairs, and a status history records each handoff.
-
-`PHP` `Laravel` `Blade` `MySQL` `Chart.js` `PHPUnit`
-
-### [AquaGuard AI](https://github.com/faridahmadkan/AquaGuard_AI)　·　Campus water monitoring
-
-This prototype checks meter readings for unusual consumption, groups related readings into events, and estimates how much water a faster response could save. It includes a seven-day forecast and a benchmark using simulated data.
-
-`Python` `Streamlit` `Time series` `Data validation`
-
-### [FastBook](https://github.com/faridahmadkan/FastBook)　·　Desktop business software
-
-A Windows application for retailers and wholesalers to manage customers, stock, sales, and invoices in one place. The repository includes the database diagram alongside the application.
-
-`Python` `PyQt6` `SQLite`
-
-<details>
-<summary><strong>More projects · Telegram, networking, and Python education</strong></summary>
-
-| Repository | What it does |
-| --- | --- |
-| [TalkMate](https://github.com/faridahmadkan/talkmate-mini-app) | Brings weather forecasts, news, and music into a React Mini App inside Telegram. |
-| [Khan Streamer](https://github.com/faridahmadkan/tg_streamer) | Handles voice chat playback in approved Telegram groups and exposes a health check for deployment. |
-| [Socket Messaging](https://github.com/faridahmadkan/socket_messaging) | Demonstrates client-server messaging with Python sockets, threads, and a Tkinter interface. |
-| [All in One Python](https://github.com/faridahmadkan/All_in_One_Python) | Pairs Python concepts with runnable examples, exercises, and small projects. |
-
-</details>
 
 ## Technologies
 
@@ -124,7 +86,43 @@ A Windows application for retailers and wholesalers to manage customers, stock, 
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=faridahmadkan&amp;bg_color=0d1117&amp;color=93c5df&amp;line=56dcc5&amp;point=ffbe75&amp;area=true&amp;hide_border=true&amp;custom_title=Recent%20contributions" alt="Recent GitHub contributions by day" />
 </p>
 
-<sub>Third-party cards use public data and may lag behind GitHub. Private work can be missing from commit, issue, and pull request totals. [View activity on GitHub](https://github.com/faridahmadkan#year-list-container) · [Browse repositories](https://github.com/faridahmadkan?tab=repositories)</sub>
+## Selected projects
+
+### [Dr. Ihsanullah Salarzai](https://drsalarzai.com/)　·　Multilingual healthcare website
+
+Patients can browse **100 procedure guides**, compare options, and request a consultation in English, Dari, or Pashto. I used a shared content model to keep the language versions aligned and handled the site from design through hosting and HTTPS setup.
+
+`JavaScript` `RTL layouts` `Vazirmatn` `Render` `Cloudflare`
+
+### [CivicTrack](https://github.com/faridahmadkan/CivicTrack)　·　Municipal services
+
+Residents report problems such as a leaking pipe or broken streetlight with a location and photo. Administrators assign the work, field staff document repairs, and a status history records each handoff.
+
+`PHP` `Laravel` `Blade` `MySQL` `Chart.js` `PHPUnit`
+
+### [AquaGuard AI](https://github.com/faridahmadkan/AquaGuard_AI)　·　Campus water monitoring
+
+This prototype checks meter readings for unusual consumption, groups related readings into events, and estimates how much water a faster response could save. It includes a seven-day forecast and a benchmark using simulated data.
+
+`Python` `Streamlit` `Time series` `Data validation`
+
+### [FastBook](https://github.com/faridahmadkan/FastBook)　·　Desktop business software
+
+A Windows application for retailers and wholesalers to manage customers, stock, sales, and invoices in one place. The repository includes the database diagram alongside the application.
+
+`Python` `PyQt6` `SQLite`
+
+<details>
+<summary><strong>More projects · Telegram, networking, and Python education</strong></summary>
+
+| Repository | What it does |
+| --- | --- |
+| [TalkMate](https://github.com/faridahmadkan/talkmate-mini-app) | Brings weather forecasts, news, and music into a React Mini App inside Telegram. |
+| [Khan Streamer](https://github.com/faridahmadkan/tg_streamer) | Handles voice chat playback in approved Telegram groups and exposes a health check for deployment. |
+| [Socket Messaging](https://github.com/faridahmadkan/socket_messaging) | Demonstrates client-server messaging with Python sockets, threads, and a Tkinter interface. |
+| [All in One Python](https://github.com/faridahmadkan/All_in_One_Python) | Pairs Python concepts with runnable examples, exercises, and small projects. |
+
+</details>
 
 ## What I'm learning
 
