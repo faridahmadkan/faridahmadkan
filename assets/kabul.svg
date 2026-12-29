@@ -1,14 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280" role="img" aria-labelledby="title">
 <title id="title">Farid Ahmad Khan · Web and Python Developer · Kabul, Afghanistan</title>
 <defs>
-<linearGradient id="sky" x2="1" y2=".28"><stop stop-color="#09192f"/><stop offset=".62" stop-color="#102c45"/><stop offset="1" stop-color="#106466"/></linearGradient>
+<linearGradient id="sky" x2="1" y2=".28"><stop stop-color="#0b1030"/><stop offset=".62" stop-color="#202155"/><stop offset="1" stop-color="#07556d"/></linearGradient>
 <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle r="1" cx="3" cy="3" fill="#96ffdf" opacity=".19"/></pattern>
 <clipPath id="frame"><rect width="1100" height="280" rx="18"/></clipPath>
+<linearGradient id="name"><stop stop-color="#5fffe1"/><stop offset=".36" stop-color="#81dcff"/><stop offset=".69" stop-color="#c3aeff"/><stop offset="1" stop-color="#ffa4cd"/></linearGradient>
+<linearGradient id="aurora"><stop stop-color="#17eccc"/><stop offset=".42" stop-color="#508cff"/><stop offset=".72" stop-color="#ae6fff"/><stop offset="1" stop-color="#ff82be"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe4a1"/><stop offset="1" stop-color="#ff719b"/></linearGradient>
+<style>
+@keyframes drift {from{transform:translateX(-98px)}to{transform:translateX(74px)}}
+@keyframes breathe {from{opacity:.22}to{opacity:.96}}
+.ribbons{animation:drift 10s ease-in-out infinite alternate}
+.tide{animation:drift 8s ease-in-out -4s infinite alternate-reverse}
+.star{animation:breathe 3s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){.ribbons,.tide,.star{animation:none}}
+</style>
 </defs>
 <g clip-path="url(#frame)">
 <rect width="1100" height="280" fill="url(#sky)"/>
 <rect x="535" width="565" height="280" fill="url(#dots)"/>
-<circle cx="878" cy="132" r="86" fill="#ffcb88"/>
+<g class="ribbons" fill="none" stroke="url(#aurora)">
+<path opacity="0.08" stroke-width="1" d="M-170 15 C140 -160 370 70 570 18 S850 -64 1300 25"/>
+<path opacity="0.094" stroke-width="1" d="M-170 19 C140 -157 370 65 570 20 S850 -57 1300 29"/>
+<path opacity="0.108" stroke-width="1" d="M-170 23 C140 -154 370 60 570 22 S850 -50 1300 33"/>
+<path opacity="0.122" stroke-width="1" d="M-170 27 C140 -151 370 55 570 24 S850 -43 1300 37"/>
+<path opacity="0.136" stroke-width="1" d="M-170 31 C140 -148 370 50 570 26 S850 -36 1300 41"/>
+<path opacity="0.15000000000000002" stroke-width="1" d="M-170 35 C140 -145 370 45 570 28 S850 -29 1300 45"/>
+<path opacity="0.164" stroke-width="1" d="M-170 39 C140 -142 370 40 570 30 S850 -22 1300 49"/>
+<path opacity="0.178" stroke-width="1" d="M-170 43 C140 -139 370 35 570 32 S850 -15 1300 53"/>
+<path opacity="0.192" stroke-width="1" d="M-170 47 C140 -136 370 30 570 34 S850 -8 1300 57"/>
+<path opacity="0.20600000000000002" stroke-width="1" d="M-170 51 C140 -133 370 25 570 36 S850 -1 1300 61"/>
+<path opacity="0.22000000000000003" stroke-width="1" d="M-170 55 C140 -130 370 20 570 38 S850 6 1300 65"/>
+<path opacity="0.23399999999999999" stroke-width="1" d="M-170 59 C140 -127 370 15 570 40 S850 13 1300 69"/>
+<path opacity="0.248" stroke-width="1" d="M-170 63 C140 -124 370 10 570 42 S850 20 1300 73"/>
+<path opacity="0.262" stroke-width="1" d="M-170 67 C140 -121 370 5 570 44 S850 27 1300 77"/>
+<path opacity="0.276" stroke-width="1" d="M-170 71 C140 -118 370 0 570 46 S850 34 1300 81"/>
+<path opacity="0.29" stroke-width="2" d="M-170 75 C140 -115 370 -5 570 48 S850 41 1300 85"/>
+</g>
+<path transform="translate(540 73)" class="star" style="animation-delay:-0s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<path transform="translate(612 126)" class="star" style="animation-delay:-0.7s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<path transform="translate(685 55)" class="star" style="animation-delay:-1.4s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<path transform="translate(748 77)" class="star" style="animation-delay:-2.0999999999999996s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<path transform="translate(994 41)" class="star" style="animation-delay:-2.8s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<path transform="translate(1045 68)" class="star" style="animation-delay:-3.5s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<path transform="translate(645 172)" class="star" style="animation-delay:-4.199999999999999s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<path transform="translate(1070 22)" class="star" style="animation-delay:-4.8999999999999995s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<path transform="translate(579 182)" class="star" style="animation-delay:-5.6s" fill="#d6faff" d="M0 -5 L1 -1 5 0 1 1 0 5 -1 1 -5 0 -1 -1Z"/>
+<circle cx="878" cy="132" r="86" fill="url(#sun)"/>
 <g fill="none" stroke="#ffe5bb" opacity=".38"><circle cx="878" cy="132" r="97"/><circle cx="878" cy="132" r="113"/></g>
 <path fill="#407b88" d="M500 280L723 99 752 122 786 91 899 179 991 81 1056 135 1100 96V280Z"/>
 <path fill="#204d65" d="M480 280L670 181 700 190 824 78 915 165 966 122 1100 218V280Z"/>
@@ -25,10 +63,26 @@
 <path d="M405 337 Q620 269 747 294 T1100 237" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
 <path d="M405 344 Q620 276 747 300 T1100 248" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
 <path d="M405 351 Q620 283 747 306 T1100 259" stroke="#59d6c9" stroke-opacity=".33" fill="none"/>
+<g class="tide" fill="none" stroke="url(#aurora)">
+<path opacity="0.6" stroke-width="1.6" d="M-170 218 C45 328 186 292 351 241 S 591 195 840 322"/>
+<path opacity="0.57" stroke-width="1.6" d="M-170 224 C45 330 186 287 351 245 S 591 200 840 322"/>
+<path opacity="0.54" stroke-width="1.6" d="M-170 230 C45 332 186 282 351 249 S 591 205 840 322"/>
+<path opacity="0.51" stroke-width="1.6" d="M-170 236 C45 334 186 277 351 253 S 591 210 840 322"/>
+<path opacity="0.48" stroke-width="1.6" d="M-170 242 C45 336 186 272 351 257 S 591 215 840 322"/>
+<path opacity="0.44999999999999996" stroke-width="1.6" d="M-170 248 C45 338 186 267 351 261 S 591 220 840 322"/>
+<path opacity="0.42" stroke-width="1.6" d="M-170 254 C45 340 186 262 351 265 S 591 225 840 322"/>
+<path opacity="0.39" stroke-width="1.6" d="M-170 260 C45 342 186 257 351 269 S 591 230 840 322"/>
+<path opacity="0.36" stroke-width="1.6" d="M-170 266 C45 344 186 252 351 273 S 591 235 840 322"/>
+<path opacity="0.32999999999999996" stroke-width="1.6" d="M-170 272 C45 346 186 247 351 277 S 591 240 840 322"/>
+<path opacity="0.3" stroke-width="1.6" d="M-170 278 C45 348 186 242 351 281 S 591 245 840 322"/>
+<path opacity="0.27" stroke-width="1.6" d="M-170 284 C45 350 186 237 351 285 S 591 250 840 322"/>
+<path opacity="0.24" stroke-width="1.6" d="M-170 290 C45 352 186 232 351 289 S 591 255 840 322"/>
+<path opacity="0.20999999999999996" stroke-width="1.6" d="M-170 296 C45 354 186 227 351 293 S 591 260 840 322"/>
+</g>
 <g font-family="Verdana,DejaVu Sans,sans-serif">
 <path stroke="#63ead1" stroke-width="4" d="M50 53h44"/>
 <text x="109" y="59" font-size="17" letter-spacing="3" fill="#82f5dc">KABUL, AFGHANISTAN</text>
-<text x="46" y="134" font-size="55" font-weight="700" letter-spacing="-2" fill="#f8fafc">Farid Ahmad Khan</text>
+<text x="46" y="134" font-size="62" font-weight="700" letter-spacing="-2" fill="url(#name)">Farid Ahmad Khan</text>
 <text x="49" y="182" font-size="29" fill="#d6e8f5">Web &amp; Python Developer</text>
 <text x="50" y="239" font-family="monospace" font-size="19" fill="#82f5dc">faridahmad.com</text>
 </g></g></svg>
